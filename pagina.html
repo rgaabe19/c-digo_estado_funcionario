@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+    <h1>Pesquisa de Clima Organizacional</h1>
+
+    <p>
+        <script>
+            let nome = prompt("Digite seu nome: ");
+            let sobrenome = prompt("Digite seu sobrenome: ");
+
+            document.write("Olá funcionário " + nome + " " + sobrenome);
+        </script>, a pesquisa do ambiene de trabalho ajuda a avaliar as opiniões dos funcionários de uma organização, e, assim, identificar oportunidades de melhoria que ajudam no desempenho de seu trabalho. Ao dar voz aos funcionários por meio dessa ferramenta, você terá em mãos as referências necessárias para antecipar ou resolver problemas em sua organização. Responda a pesquisa.
+    </p>
+
+    <h3>Como está seu dia?</h3>
+
+    <div id="areaEmoji" style="font-size: 80px; margin: 20px 0; min-height: 100px;"></div>
+
+        <img src="" alt="">
+
+        <button onclick="votar('😊')">Feliz</button>
+
+        <button onclick="votar('😥')">Triste</button>
+
+        <button onclick="votar('🤬')">Bravo</button>
+
+        <button onclick="votar('😕')">Confuso</button>
+    </div>
+
+    <script>
+        function votar(emojiEscolhido){
+            document.getElementById("areaEmoji").innerHTML = emojiEscolhido;
+
+            console.log("O funcionário votou: " + emojiEscolhido)
+        }
+    </script>
+</body>
+</html>
